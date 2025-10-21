@@ -1,5 +1,5 @@
 # XiXi1980
-Official website for the XiXi Chapter – includes public chapter info, event calendar, photo gallery, member archive, and digital memorial.
+Official website for the XiXi Chapter 
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -49,7 +49,7 @@ Official website for the XiXi Chapter – includes public chapter info, event ca
     </header>
     <main>
         <h2>Brotherhood. Tradition. Questionable Decisions.</h2>
-        <p>This is the placeholder homepage for the XiXi Chapter of [Fraternity Name]. Here you will eventually find:</p>
+        <p>This is the placeholder homepage for the XiXi Chapter of Alpha Phi Alpha Fraternity Inc. Here you will eventually find:</p>
         <ul>
             <li>Chapter info and national links</li>
             <li>Event calendar (yes, including that one)</li>
